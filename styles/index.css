@@ -1,0 +1,43 @@
+
+
+.main-container{
+    width: 380px;
+    height: 600px;
+    border  : 1px black solid;
+    padding: 2%;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 5%;
+}
+
+.main-screen{
+    width: 100%;
+    height: 120px;
+    border-radius: 2%;
+    border:1px black solid;
+    font-size: 50px;
+
+    display: flex;
+    align-items: center;    /* Centra el número verticalmente */
+    justify-content: flex-end; /* Alinea los números a la derecha (como una calculadora real) */
+    padding: 0 10px;        /* Espacio para que el número no pegue al borde */
+    box-sizing: border-box; /* Asegura que el padding no agrande la caja */
+    overflow: hidden;       /* Corta el texto si sobrepasa el tamaño */
+    white-space: nowrap;    /* Evita que el número se salte de línea hacia abajo */
+    text-overflow: ellipsis; /* (Opcional) Pone "..." si el número es demasiado largo */
+}
+
+.btn{
+    width: 80px;
+    height: 80px;
+    border: 1px black solid;
+    border-radius: 50%;
+}
+
+.btn-container{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}   
